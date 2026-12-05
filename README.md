@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Divya Mohan Singh</h1>
 
-<h3 align="center">Software Engineer | Full-Stack Python Django Developer | IIT Madras</h3>
+<h3 align="center">Full-Stack Python & Django Engineer | AI & SaaS Systems | IIT Madras Graduate</h3>
 
 <p align="center">
   <a href="https://wa.me/919506933715">
@@ -9,7 +9,7 @@
   <a href="mailto:divymohan.awgp@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/divya-mohan-singh-b321a61a0">
+  <a href="https://www.linkedin.com/in/divya-mohan-singh-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/divy-mohan">
@@ -19,20 +19,24 @@
 
 ---
 
-# 👨‍💻 About Me
-I am a dedicated Software Engineer and Full-Stack Python/Django developer, currently pursuing Electronics and Communication Engineering at **IIT Madras**. I specialize in building scalable, production-grade backend systems and delivering comprehensive digital solutions through my agency, **VedMata Web Designing / VMD Online Services**.
+## 👨‍💻 About Me
+I am a **Full-Stack Python & Django Engineer** and **IIT Madras Graduate (B.Tech, 2021–2025)** specializing in production-grade backend systems, SaaS platforms, high-throughput APIs, and AI/LLM integrations.
+
+- 🔭 **Open to Work:** Full-Time / Contract Software Engineer roles (**Remote** or **Lucknow / Noida / Delhi NCR**)
+- 🛠️ **Available for Services:** Custom SaaS MVPs, Django/DRF/React/AWS Backends, WhatsApp & Workflow Automation, AI Integrations
+- 💬 **Direct Contact:** [WhatsApp +91 9506933715](https://wa.me/919506933715)
 
 ---
 
-# 🚀 Core Competencies
-- **Backend Architecture:** Python, Django, FastAPI, Django REST Framework.
-- **Full-Stack Development:** Next.js integration, WebSockets, Real-time systems.
-- **DevOps & Cloud:** AWS, Docker, Linux (Nginx/Gunicorn), CI/CD pipelines.
-- **Database Management:** PostgreSQL, Redis, Database Optimization.
+## 🚀 Core Competencies
+- **Backend Architecture:** Python, Django, Django REST Framework (DRF), FastAPI, RBAC, Atomic Transactions
+- **Async & Concurrency:** Redis, Celery, WebSockets, Rate-Limited Queues, Idempotent APIs
+- **Full-Stack & Mobile:** React, Next.js, Flutter integration, REST/Webhook APIs
+- **DevOps & Cloud:** AWS, Docker, Linux (Nginx/Gunicorn), PostgreSQL, CI/CD
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Tech Stack
 ### Languages
 ![Python](https://skillicons.dev/icons?i=python)
 ![JavaScript](https://skillicons.dev/icons?i=js)
@@ -41,29 +45,29 @@ I am a dedicated Software Engineer and Full-Stack Python/Django developer, curre
 ### Frameworks & Tools
 ![Django](https://skillicons.dev/icons?i=django)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://skillicons.dev/icons?i=react)
 ![Next.js](https://skillicons.dev/icons?i=nextjs)
+![Redis](https://skillicons.dev/icons?i=redis)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
 ![Docker](https://skillicons.dev/icons?i=docker)
 ![AWS](https://skillicons.dev/icons?i=aws)
 
 ---
 
-# 🌐 Portfolio & Projects
-I design and manage professional platforms, ensuring high performance, SEO optimization, and secure infrastructure.
-
-| Project Name | Description | URL |
+## 🏗️ Featured Engineering Systems
+| Project | Architecture & Impact | Link |
 | :--- | :--- | :--- |
-| **YouthCell** | National Scale Youth Platform | [youth.awgp.org](https://youth.awgp.org/) |
-| **FoundrFuse** | AI-Powered Startup Matchmaking | [foundrfuse.com](https://www.foundrfuse.com/) |
-| **Professional Writers CMS** | Real-time chat & Order Mgmt | [professionalwriters.in](https://www.professionalwriters.in/) |
-| **IndianYaatra** | Travel & Destination CRM | [indianyaatra.com](https://indianyaatra.com/) |
-| **Swasti Naturals** | Ayurvedic E-commerce | [swastinaturals.com](https://www.swastinaturals.com/) |
-| **Naturoayurved** | Wellness & Appointment Portal | [naturoayurved.com](https://www.naturoayurved.com/) |
-| **Diya Delhi** | Local Services Platform | [diyadelhi.com](https://diyadelhi.com/) |
-| **Uppyp** | On-demand Local Search | [uppyp.in](https://uppyp.in/) |
+| **Charity ERP (`charity_erp`)** | Enterprise NGO/Trust ERP with strict RBAC, donor/fund tracking & modular Django backend | [GitHub](https://github.com/divy-mohan/charity_erp) |
+| **Bulk WhatsApp API (`BULK_WHATSAPP_API`)** | High-throughput async messaging & webhook pipeline with rate-limiting & idempotency | [GitHub](https://github.com/divy-mohan/BULK_WHATSAPP_API) |
+| **Swawlamban** | Full-stack Web + Flutter cross-platform community & workflow system | [GitHub](https://github.com/Vedmata-Team/Swawlamban) |
+| **Real Estate CRM** | Lead pipeline, property inventory & automated follow-up workflows | [GitHub](https://github.com/divy-mohan/Real-estate-crm) |
+| **Bharat Learning Network** | Scalable EdTech platform built for high-volume student workflows | [GitHub](https://github.com/divy-mohan/Bharat_Learning_Network) |
+| **YouthCell** | National-scale youth platform (50+ Django models) | [youth.awgp.org](https://youth.awgp.org/) |
+| **FoundrFuse** | AI-powered startup matchmaking platform | [foundrfuse.com](https://www.foundrfuse.com/) |
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=divy-mohan&show_icons=true&theme=tokyonight"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divy-mohan&layout=compact&theme=tokyonight"/>
@@ -71,8 +75,7 @@ I design and manage professional platforms, ensuring high performance, SEO optim
 
 ---
 
-# 📫 Let's Connect
-- **WhatsApp:** [+91 9506933715](https://wa.me/919506933715)
-- **Personal Email:** [divymohan.awgp@gmail.com](mailto:divymohan.awgp@gmail.com)
-- **Academic Email:** 23f3000104@es.studyiitm.ac.in
-- **LinkedIn:** [Divya Mohan Singh](https://www.linkedin.com/in/divya-mohan-singh-b321a61a0)
+## 📫 Let's Connect
+- **WhatsApp / Call:** [+91 9506933715](https://wa.me/919506933715)
+- **Email:** [divymohan.awgp@gmail.com](mailto:divymohan.awgp@gmail.com)
+- **LinkedIn:** [linkedin.com/in/divya-mohan-singh-dev](https://www.linkedin.com/in/divya-mohan-singh-dev/)
