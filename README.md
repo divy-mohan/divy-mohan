@@ -69,14 +69,6 @@ I am a **Full-Stack Python & Django Engineer** and **IIT Madras Graduate (B.Tech
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=divy-mohan&show_icons=true&theme=tokyonight"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divy-mohan&layout=compact&theme=tokyonight"/>
-</p>
-
----
-
 ## 📫 Let's Connect
 - **WhatsApp / Call:** [+91 9506933715](https://wa.me/919506933715)
 - **Email:** [divymohan.awgp@gmail.com](mailto:divymohan.awgp@gmail.com)
