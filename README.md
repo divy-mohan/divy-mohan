@@ -15,6 +15,9 @@
   <a href="https://github.com/divy-mohan">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+  <a href="https://github.com/divy-mohan?tab=followers">
+    <img src="https://img.shields.io/github/followers/divy-mohan?style=for-the-badge&logo=github&color=2ea44f"/>
+  </a>
 </p>
 
 <p align="center"><strong>📞 +91 9506933715</strong></p>
