@@ -59,16 +59,17 @@ I am a **Full-Stack Python & Django Engineer** and **IIT Madras Graduate (B.Tech
 
 ---
 
-## 🏗️ Featured Engineering Systems
-| Project | Architecture & Impact | Link |
+## 🏗️ Featured Engineering Systems (Top 8)
+| Project | Core Management & System Architecture | Link |
 | :--- | :--- | :--- |
-| **Charity ERP (`charity_erp`)** | Enterprise NGO/Trust ERP with strict RBAC, donor/fund tracking & modular Django backend | [GitHub](https://github.com/divy-mohan/charity_erp) |
-| **Bulk WhatsApp API (`BULK_WHATSAPP_API`)** | High-throughput async messaging & webhook pipeline with rate-limiting & idempotency | [GitHub](https://github.com/divy-mohan/BULK_WHATSAPP_API) |
-| **Swawlamban** | Full-stack Web + Flutter cross-platform community & workflow system | [GitHub](https://github.com/Vedmata-Team/Swawlamban) |
+| **Election & Bulk WhatsApp System (`ElectroOS`)** | High-load election campaign & voter outreach engine with instant image generation, async Redis queues, rate-limiting & bulk dispatch | [GitHub](https://github.com/divy-mohan/BULK_WHATSAPP_API) |
+| **Charity & NGO ERP (`charity_erp`)** | Enterprise NGO/Trust ERP with strict RBAC, donor/fund accounting & modular Django backend | [GitHub](https://github.com/divy-mohan/charity_erp) |
+| **Swawlamban** | Full-stack Web + Flutter cross-platform community & workflow management system | [GitHub](https://github.com/Vedmata-Team/Swawlamban) |
 | **Real Estate CRM** | Lead pipeline, property inventory & automated follow-up workflows | [GitHub](https://github.com/divy-mohan/Real-estate-crm) |
-| **Bharat Learning Network** | Scalable EdTech platform built for high-volume student workflows | [GitHub](https://github.com/divy-mohan/Bharat_Learning_Network) |
+| **Hospital Admin System** | Clinical & administrative management system for patient records, scheduling & RBAC | [GitHub](https://github.com/divy-mohan) |
+| **Bharat Learning Network** | Scalable EdTech & LMS platform built for high-volume student workflows | [GitHub](https://github.com/divy-mohan/Bharat_Learning_Network) |
 | **YouthCell** | National-scale youth platform (50+ Django models) | [youth.awgp.org](https://youth.awgp.org/) |
-| **FoundrFuse** | AI-powered startup matchmaking platform | [foundrfuse.com](https://www.foundrfuse.com/) |
+| **FoundrFuse** | AI-powered startup matchmaking & founder networking platform | [foundrfuse.com](https://www.foundrfuse.com/) |
 
 ---
 
